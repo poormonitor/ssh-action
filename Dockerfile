@@ -1,4 +1,7 @@
 FROM alpine:latest
+
+RUN sed -i "s/dl-cdn.alpinelinux.org/mirrors.ustc.edu.cn/g" /etc/apk/repositories
+
 RUN apk update && \
   apk add --no-cache ca-certificates \
   openssh-client \
